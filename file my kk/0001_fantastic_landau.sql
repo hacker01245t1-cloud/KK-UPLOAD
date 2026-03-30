@@ -1,0 +1,1 @@
+ALTER TABLE `files` ADD `isPublic` boolean DEFAULT false NOT NULL;
